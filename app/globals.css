@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f6f2;
+  --surface: #ffffff;
+  --surface-muted: #f1f0ea;
+  --surface-strong: #e7e4dc;
+  --border: #d8d3c8;
+  --border-strong: #bfb7a5;
+  --text: #1d1f1a;
+  --text-muted: #5c6156;
+  --text-soft: #73786d;
+  --accent: #31473a;
+  --accent-soft: #e2ebe5;
+  --risk: #6d4b38;
+  --risk-soft: #f1e7e0;
+  --priority-high: #4f3023;
+  --priority-high-soft: #f4e8e1;
+  --priority-medium: #5b5c2b;
+  --priority-medium-soft: #efefdf;
+  --priority-low: #31473a;
+  --priority-low-soft: #e3ece5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(49, 71, 58, 0.08), transparent 28%),
+    linear-gradient(180deg, #f9f8f4 0%, var(--background) 100%);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(49, 71, 58, 0.18);
+}
+
+.prose-copy {
+  color: var(--text-muted);
+}
+
+.section-anchor {
+  scroll-margin-top: 7rem;
+}
